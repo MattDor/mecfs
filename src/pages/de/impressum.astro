@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const locale = 'de';
+---
+
+<BaseLayout locale={locale} title="Impressum — ME/CFS Informationsportal">
+  <div class="mx-auto max-w-3xl px-4 py-16 sm:px-6">
+    <h1 class="text-3xl font-bold text-gray-900">Impressum</h1>
+    <div class="prose prose-gray mt-8 max-w-none">
+      <p class="text-gray-500 italic">
+        Dieses Impressum ist ein Platzhalter. Bitte ersetzen Sie die folgenden Angaben
+        durch Ihre tatsächlichen Daten gemäß § 5 TMG.
+      </p>
+
+      <h2>Angaben gemäß § 5 TMG</h2>
+      <p>
+        [Vor- und Nachname]<br />
+        [Straße und Hausnummer]<br />
+        [PLZ Ort]<br />
+        [Land]
+      </p>
+
+      <h2>Kontakt</h2>
+      <p>
+        E-Mail: [ihre@email.de]
+      </p>
+
+      <h2>Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV</h2>
+      <p>
+        [Vor- und Nachname]<br />
+        [Anschrift wie oben]
+      </p>
+
+      <h2>Haftungsausschluss</h2>
+      <p>
+        Die Inhalte dieser Website wurden mit größter Sorgfalt erstellt.
+        Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte
+        können wir jedoch keine Gewähr übernehmen.
+      </p>
+      <p>
+        Die auf dieser Website bereitgestellten Informationen dienen ausschließlich
+        der allgemeinen Information und ersetzen keine professionelle medizinische Beratung.
+      </p>
+    </div>
+  </div>
+</BaseLayout>

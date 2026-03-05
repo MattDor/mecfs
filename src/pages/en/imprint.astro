@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const locale = 'en';
+---
+
+<BaseLayout locale={locale} title="Imprint — ME/CFS Information Portal">
+  <div class="mx-auto max-w-3xl px-4 py-16 sm:px-6">
+    <h1 class="text-3xl font-bold text-gray-900">Imprint</h1>
+    <div class="prose prose-gray mt-8 max-w-none">
+      <p class="text-gray-500 italic">
+        This imprint is a placeholder. Please replace the following information
+        with your actual details as required by German law (§ 5 TMG).
+      </p>
+
+      <h2>Information according to § 5 TMG</h2>
+      <p>
+        [Full Name]<br />
+        [Street and Number]<br />
+        [Postal Code City]<br />
+        [Country]
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Email: [your@email.com]
+      </p>
+
+      <h2>Disclaimer</h2>
+      <p>
+        The contents of this website have been created with the greatest care.
+        However, we cannot guarantee the accuracy, completeness, or timeliness
+        of the content.
+      </p>
+      <p>
+        The information provided on this website is for general informational
+        purposes only and does not replace professional medical advice.
+      </p>
+    </div>
+  </div>
+</BaseLayout>

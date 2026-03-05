@@ -1,0 +1,50 @@
+---
+import LanguageSwitcher from './LanguageSwitcher.astro';
+import { type Locale, t } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const i18n = t(locale);
+const forumUrl = import.meta.env.PUBLIC_DISCOURSE_URL ?? '#';
+---
+
+<header class="sticky top-0 z-50 border-b border-gray-200 bg-white/95 backdrop-blur-sm">
+  <nav class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
+    <!-- Logo / Site Name -->
+    <a href={`/${locale}/`} class="flex items-center gap-2 text-lg font-bold text-primary-700">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+      </svg>
+      <span class="hidden sm:inline">ME/CFS</span>
+    </a>
+
+    <!-- Navigation Links -->
+    <div class="flex items-center gap-2 sm:gap-4">
+      <a href={`/${locale}/`} class="rounded-md px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-100 hover:text-primary-700 transition-colors">
+        {i18n.nav.home}
+      </a>
+      <a href={forumUrl} target="_blank" rel="noopener noreferrer" class="rounded-md px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-100 hover:text-primary-700 transition-colors">
+        {i18n.nav.forum}
+      </a>
+      <a href={`/${locale}/#downloads`} class="rounded-md px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-100 hover:text-primary-700 transition-colors">
+        {i18n.nav.downloads}
+      </a>
+
+      <div class="mx-1 h-5 w-px bg-gray-300 hidden sm:block"></div>
+
+      <LanguageSwitcher locale={locale} />
+
+      <!-- Auth button (client-side, will be enhanced with Amplify) -->
+      <a
+        href={`/${locale}/login/`}
+        class="rounded-md bg-primary-600 px-4 py-2 text-sm font-medium text-white hover:bg-primary-700 transition-colors"
+        data-auth-trigger
+      >
+        {i18n.nav.login}
+      </a>
+    </div>
+  </nav>
+</header>

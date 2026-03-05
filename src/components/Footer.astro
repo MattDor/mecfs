@@ -1,0 +1,37 @@
+---
+import { type Locale, t, getLocalizedPath } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const i18n = t(locale);
+const year = new Date().getFullYear();
+---
+
+<footer class="border-t border-gray-200 bg-gray-50">
+  <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+    <div class="flex flex-col items-center justify-between gap-6 sm:flex-row">
+      <!-- Left: Copyright + Disclaimer -->
+      <div class="text-center sm:text-left">
+        <p class="text-sm font-medium text-gray-700">
+          {i18n.footer.copyright.replace('{year}', String(year))}
+        </p>
+        <p class="mt-1 text-xs text-gray-500">
+          {i18n.footer.disclaimer}
+        </p>
+      </div>
+
+      <!-- Right: Legal Links -->
+      <div class="flex gap-6 text-sm text-gray-500">
+        <a href={getLocalizedPath('/impressum/', locale)} class="hover:text-gray-700 transition-colors">
+          {i18n.nav.imprint}
+        </a>
+        <a href={getLocalizedPath('/datenschutz/', locale)} class="hover:text-gray-700 transition-colors">
+          {i18n.nav.privacy}
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,50 @@
+---
+import { type Locale, t } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const i18n = t(locale);
+const forumUrl = import.meta.env.PUBLIC_DISCOURSE_URL ?? '#';
+---
+
+<section class="relative overflow-hidden bg-gradient-to-br from-primary-50 via-white to-accent-50">
+  <div class="mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28 lg:py-32">
+    <div class="max-w-3xl">
+      <p class="mb-3 text-sm font-semibold uppercase tracking-wider text-primary-600">
+        {i18n.hero.subtitle}
+      </p>
+      <h1 class="text-4xl font-extrabold tracking-tight text-gray-900 sm:text-5xl lg:text-6xl">
+        {i18n.hero.title}
+      </h1>
+      <p class="mt-6 text-lg leading-relaxed text-gray-600 sm:text-xl">
+        {i18n.hero.description}
+      </p>
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a
+          href={forumUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center rounded-lg bg-primary-600 px-6 py-3 text-base font-semibold text-white shadow-sm hover:bg-primary-700 transition-colors"
+        >
+          {i18n.hero.cta_forum}
+          <svg xmlns="http://www.w3.org/2000/svg" class="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+          </svg>
+        </a>
+        <a
+          href={`/${locale}/#downloads`}
+          class="inline-flex items-center rounded-lg border border-gray-300 bg-white px-6 py-3 text-base font-semibold text-gray-700 shadow-sm hover:bg-gray-50 transition-colors"
+        >
+          {i18n.hero.cta_downloads}
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Decorative background element -->
+  <div class="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-primary-100 opacity-50 blur-3xl"></div>
+  <div class="absolute -bottom-10 -left-10 h-48 w-48 rounded-full bg-accent-100 opacity-50 blur-3xl"></div>
+</section>

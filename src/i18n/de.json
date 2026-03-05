@@ -1,0 +1,63 @@
+{
+  "site": {
+    "title": "ME/CFS Informationsportal",
+    "description": "Informationen, Ressourcen und Community für Menschen mit ME/CFS (Myalgische Enzephalomyelitis / Chronisches Fatigue-Syndrom)"
+  },
+  "nav": {
+    "home": "Startseite",
+    "forum": "Forum",
+    "downloads": "Downloads",
+    "login": "Anmelden",
+    "register": "Registrieren",
+    "logout": "Abmelden",
+    "imprint": "Impressum",
+    "privacy": "Datenschutz"
+  },
+  "hero": {
+    "title": "ME/CFS verstehen",
+    "subtitle": "Myalgische Enzephalomyelitis / Chronisches Fatigue-Syndrom",
+    "description": "ME/CFS ist eine schwere, chronische Multisystemerkrankung, die zu erheblichen Einschränkungen der Aktivitäten des täglichen Lebens führt. Hier finden Sie verlässliche Informationen, Ressourcen und eine unterstützende Community.",
+    "cta_forum": "Zum Forum",
+    "cta_downloads": "Infomaterial herunterladen"
+  },
+  "sections": {
+    "what_is": {
+      "title": "Was ist ME/CFS?",
+      "text": "ME/CFS (Myalgische Enzephalomyelitis / Chronisches Fatigue-Syndrom) ist eine komplexe, chronische Erkrankung, die multiple Organsysteme betrifft. Das Hauptmerkmal ist eine ausgeprägte Zustandsverschlechterung nach minimaler körperlicher oder geistiger Anstrengung (Post-Exertional Malaise, PEM).",
+      "symptoms_title": "Kernsymptome",
+      "symptoms": [
+        "Schwere, anhaltende Fatigue (nicht durch Ruhe besserbar)",
+        "Post-Exertional Malaise (PEM) — Verschlechterung nach Belastung",
+        "Nicht erholsamer Schlaf",
+        "Kognitive Beeinträchtigungen (Brain Fog)",
+        "Orthostatische Intoleranz"
+      ]
+    },
+    "community": {
+      "title": "Community & Forum",
+      "text": "Tauschen Sie sich mit anderen Betroffenen, Angehörigen und Interessierten aus. Unser Forum bietet einen geschützten Raum für Erfahrungsaustausch, gegenseitige Unterstützung und aktuelle Informationen.",
+      "cta": "Forum besuchen"
+    },
+    "downloads": {
+      "title": "Infomaterial & Downloads",
+      "text": "Hier finden Sie Ratgeber, Factsheets und weiterführende Informationen zum Herunterladen.",
+      "empty": "Derzeit sind keine Downloads verfügbar."
+    }
+  },
+  "footer": {
+    "copyright": "© {year} ME/CFS Informationsportal",
+    "disclaimer": "Diese Website dient ausschließlich der Information und ersetzt keine ärztliche Beratung."
+  },
+  "auth": {
+    "login_title": "Anmelden",
+    "register_title": "Registrieren",
+    "email": "E-Mail-Adresse",
+    "password": "Passwort",
+    "confirm_password": "Passwort bestätigen",
+    "login_button": "Anmelden",
+    "register_button": "Registrieren",
+    "no_account": "Noch kein Konto?",
+    "has_account": "Bereits registriert?",
+    "forgot_password": "Passwort vergessen?"
+  }
+}

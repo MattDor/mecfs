@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Hero from '../../components/Hero.astro';
+import WhatIsCFS from '../../components/WhatIsCFS.astro';
+import CommunitySection from '../../components/CommunitySection.astro';
+import DownloadSection from '../../components/DownloadSection.astro';
+
+const locale = 'de';
+---
+
+<BaseLayout locale={locale}>
+  <Hero locale={locale} />
+  <WhatIsCFS locale={locale} />
+  <CommunitySection locale={locale} />
+  <DownloadSection locale={locale} />
+</BaseLayout>

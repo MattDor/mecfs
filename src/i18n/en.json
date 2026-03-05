@@ -1,0 +1,63 @@
+{
+  "site": {
+    "title": "ME/CFS Information Portal",
+    "description": "Information, resources, and community for people with ME/CFS (Myalgic Encephalomyelitis / Chronic Fatigue Syndrome)"
+  },
+  "nav": {
+    "home": "Home",
+    "forum": "Forum",
+    "downloads": "Downloads",
+    "login": "Sign In",
+    "register": "Register",
+    "logout": "Sign Out",
+    "imprint": "Imprint",
+    "privacy": "Privacy Policy"
+  },
+  "hero": {
+    "title": "Understanding ME/CFS",
+    "subtitle": "Myalgic Encephalomyelitis / Chronic Fatigue Syndrome",
+    "description": "ME/CFS is a serious, chronic multi-system disease that leads to significant limitations in daily life activities. Find reliable information, resources, and a supportive community here.",
+    "cta_forum": "Visit Forum",
+    "cta_downloads": "Download Resources"
+  },
+  "sections": {
+    "what_is": {
+      "title": "What is ME/CFS?",
+      "text": "ME/CFS (Myalgic Encephalomyelitis / Chronic Fatigue Syndrome) is a complex, chronic illness affecting multiple organ systems. The hallmark symptom is a substantial worsening of symptoms after minimal physical or mental exertion (Post-Exertional Malaise, PEM).",
+      "symptoms_title": "Core Symptoms",
+      "symptoms": [
+        "Severe, persistent fatigue (unrelieved by rest)",
+        "Post-Exertional Malaise (PEM) — worsening after activity",
+        "Unrefreshing sleep",
+        "Cognitive impairment (Brain Fog)",
+        "Orthostatic intolerance"
+      ]
+    },
+    "community": {
+      "title": "Community & Forum",
+      "text": "Connect with other patients, caregivers, and advocates. Our forum provides a safe space for sharing experiences, mutual support, and up-to-date information.",
+      "cta": "Visit Forum"
+    },
+    "downloads": {
+      "title": "Resources & Downloads",
+      "text": "Find guides, fact sheets, and additional information available for download.",
+      "empty": "No downloads available at this time."
+    }
+  },
+  "footer": {
+    "copyright": "© {year} ME/CFS Information Portal",
+    "disclaimer": "This website is for informational purposes only and does not replace medical advice."
+  },
+  "auth": {
+    "login_title": "Sign In",
+    "register_title": "Register",
+    "email": "Email Address",
+    "password": "Password",
+    "confirm_password": "Confirm Password",
+    "login_button": "Sign In",
+    "register_button": "Register",
+    "no_account": "Don't have an account?",
+    "has_account": "Already registered?",
+    "forgot_password": "Forgot password?"
+  }
+}

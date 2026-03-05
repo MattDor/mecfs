@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const locale = 'de';
+---
+
+<BaseLayout locale={locale} title="Datenschutzerklärung — ME/CFS Informationsportal">
+  <div class="mx-auto max-w-3xl px-4 py-16 sm:px-6">
+    <h1 class="text-3xl font-bold text-gray-900">Datenschutzerklärung</h1>
+    <div class="prose prose-gray mt-8 max-w-none">
+      <p class="text-gray-500 italic">
+        Diese Datenschutzerklärung ist ein Platzhalter. Bitte ersetzen Sie diesen Text
+        durch eine vollständige Datenschutzerklärung gemäß DSGVO.
+      </p>
+
+      <h2>1. Verantwortlicher</h2>
+      <p>
+        [Vor- und Nachname]<br />
+        [Adresse]<br />
+        E-Mail: [ihre@email.de]
+      </p>
+
+      <h2>2. Erhebung und Verarbeitung personenbezogener Daten</h2>
+      <p>
+        Beim Besuch unserer Website werden automatisch Informationen allgemeiner
+        Natur erfasst (z.B. IP-Adresse, Browsertyp, Betriebssystem). Diese Daten
+        lassen keine Rückschlüsse auf Ihre Person zu und werden ausschließlich zur
+        Sicherstellung eines reibungslosen Betriebs der Website verwendet.
+      </p>
+
+      <h2>3. Benutzerkonten</h2>
+      <p>
+        Für die Nutzung bestimmter Funktionen (z.B. Forum) ist eine Registrierung
+        erforderlich. Dabei werden folgende Daten erhoben:
+      </p>
+      <ul>
+        <li>E-Mail-Adresse</li>
+        <li>Benutzername (optional)</li>
+      </ul>
+      <p>
+        Die Authentifizierung erfolgt über AWS Cognito. Ihre Daten werden in der
+        AWS-Region eu-central-1 (Frankfurt) gespeichert.
+      </p>
+
+      <h2>4. Cookies</h2>
+      <p>
+        [Hier Cookie-Erklärung ergänzen]
+      </p>
+
+      <h2>5. Ihre Rechte</h2>
+      <p>
+        Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung
+        der Verarbeitung, Datenübertragbarkeit und Widerspruch.
+      </p>
+
+      <h2>6. Kontakt</h2>
+      <p>
+        Bei Fragen zum Datenschutz wenden Sie sich bitte an: [ihre@email.de]
+      </p>
+    </div>
+  </div>
+</BaseLayout>

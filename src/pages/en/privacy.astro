@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const locale = 'en';
+---
+
+<BaseLayout locale={locale} title="Privacy Policy — ME/CFS Information Portal">
+  <div class="mx-auto max-w-3xl px-4 py-16 sm:px-6">
+    <h1 class="text-3xl font-bold text-gray-900">Privacy Policy</h1>
+    <div class="prose prose-gray mt-8 max-w-none">
+      <p class="text-gray-500 italic">
+        This privacy policy is a placeholder. Please replace this text with a
+        complete privacy policy in compliance with GDPR.
+      </p>
+
+      <h2>1. Data Controller</h2>
+      <p>
+        [Full Name]<br />
+        [Address]<br />
+        Email: [your@email.com]
+      </p>
+
+      <h2>2. Collection and Processing of Personal Data</h2>
+      <p>
+        When visiting our website, general information is automatically collected
+        (e.g., IP address, browser type, operating system). This data cannot be
+        linked to you personally and is used solely to ensure smooth operation of
+        the website.
+      </p>
+
+      <h2>3. User Accounts</h2>
+      <p>
+        Registration is required for certain features (e.g., forum access).
+        The following data is collected:
+      </p>
+      <ul>
+        <li>Email address</li>
+        <li>Username (optional)</li>
+      </ul>
+      <p>
+        Authentication is handled by AWS Cognito. Your data is stored in the
+        AWS region eu-central-1 (Frankfurt).
+      </p>
+
+      <h2>4. Cookies</h2>
+      <p>
+        [Add cookie explanation here]
+      </p>
+
+      <h2>5. Your Rights</h2>
+      <p>
+        You have the right to access, rectification, erasure, restriction of
+        processing, data portability, and objection.
+      </p>
+
+      <h2>6. Contact</h2>
+      <p>
+        For privacy-related inquiries, please contact: [your@email.com]
+      </p>
+    </div>
+  </div>
+</BaseLayout>
