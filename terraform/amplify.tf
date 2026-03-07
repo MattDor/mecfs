@@ -1,5 +1,5 @@
 # =============================================================================
-# AWS Amplify Hosting — Frontend (Astro SSR with Node adapter)
+# AWS Amplify Hosting — Frontend (Astro static)
 # =============================================================================
 
 resource "aws_amplify_app" "frontend" {
@@ -9,7 +9,7 @@ resource "aws_amplify_app" "frontend" {
   # GitHub access token for repo connection
   access_token = var.github_access_token
 
-  platform = "WEB_COMPUTE" # SSR support (Node adapter)
+  platform = "WEB" # Static hosting
 
   # Build settings (from amplify.yml in the repo)
   build_spec = file("${path.module}/../amplify.yml")
@@ -22,7 +22,6 @@ resource "aws_amplify_app" "frontend" {
     PUBLIC_AWS_REGION          = var.aws_region
     PUBLIC_STORAGE_BUCKET      = aws_s3_bucket.downloads.bucket
     PUBLIC_DISCOURSE_URL       = "http://${aws_eip.discourse.public_ip}"
-    DISCOURSE_SSO_SECRET       = var.discourse_sso_secret
   }
 
   # Custom rules: SPA-style routing for Astro
