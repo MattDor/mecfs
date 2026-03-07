@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout locale="de" title="Anmelden | ME/CFS" description="Anmeldung zum ME/CFS Portal">
+  <section class="mx-auto max-w-3xl px-4 py-16 sm:px-6">
+    <h1 class="text-3xl font-bold text-gray-900">Anmeldung</h1>
+    <p class="mt-4 text-gray-700">
+      Die Anmeldung wird in einem nächsten Schritt mit AWS Cognito eingerichtet.
+    </p>
+    <p class="mt-2 text-gray-700">
+      Bis dahin nutzen Sie bitte das Forum direkt.
+    </p>
+    <a
+      href={import.meta.env.PUBLIC_DISCOURSE_URL ?? '#'}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="mt-6 inline-flex rounded-md bg-primary-600 px-4 py-2 text-sm font-medium text-white hover:bg-primary-700"
+    >
+      Zum Forum
+    </a>
+  </section>
+</BaseLayout>

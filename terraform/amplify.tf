@@ -24,11 +24,11 @@ resource "aws_amplify_app" "frontend" {
     PUBLIC_DISCOURSE_URL       = "http://${aws_eip.discourse.public_ip}"
   }
 
-  # Custom rules: SPA-style routing for Astro
+  # Custom rules for static Astro pages with locale prefix
   custom_rule {
-    source = "/<*>"
-    status = "404-200"
-    target = "/index.html"
+    source = "/"
+    status = "302"
+    target = "/de/"
   }
 
   tags = local.tags

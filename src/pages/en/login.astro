@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout locale="en" title="Login | ME/CFS" description="Login to the ME/CFS portal">
+  <section class="mx-auto max-w-3xl px-4 py-16 sm:px-6">
+    <h1 class="text-3xl font-bold text-gray-900">Login</h1>
+    <p class="mt-4 text-gray-700">
+      Login will be connected to AWS Cognito in the next step.
+    </p>
+    <p class="mt-2 text-gray-700">
+      Until then, please use the forum directly.
+    </p>
+    <a
+      href={import.meta.env.PUBLIC_DISCOURSE_URL ?? '#'}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="mt-6 inline-flex rounded-md bg-primary-600 px-4 py-2 text-sm font-medium text-white hover:bg-primary-700"
+    >
+      Open forum
+    </a>
+  </section>
+</BaseLayout>
